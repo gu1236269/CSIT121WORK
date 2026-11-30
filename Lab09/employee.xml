@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<employees>
+     <employee>
+        <id>1001</id>
+        <firstName>John</firstName>
+        <lastName>Smith</lastName>
+        <department>Information Technology</department>
+        <position>Web Developer</position>
+        <salary>65000</salary>
+    </employee>
+
+    <employee>
+        <id>1002</id>
+        <firstName>Mary</firstName>
+        <lastName>Johnson</lastName>
+        <department>Human Resources</department>
+        <position>HR Manager</position>
+        <salary>72000</salary>
+    </employee>
+
+    <employee>
+        <id>1003</id>
+        <firstName>James</firstName>
+        <lastName>Williams</lastName>
+        <department>Accounting</department>
+        <position>Accountant</position>
+        <salary>58000</salary>
+    </employee>
+
+    <employee>
+        <id>1004</id>
+        <firstName>Sarah</firstName>
+        <lastName>Brown</lastName>
+        <department>Marketing</department>
+        <position>Marketing Specialist</position>
+        <salary>61000</salary>
+    </employee>
+
+    <employee>
+        <id>1005</id>
+        <firstName>Michael</firstName>
+        <lastName>Jones</lastName>
+        <department>Information Technology</department>
+        <position>Systems Analyst</position>
+        <salary>68000</salary>
+    </employee>
+
+    <employee>
+        <id>1006</id>
+        <firstName>Jennifer</firstName>
+        <lastName>Garcia</lastName>
+        <department>Finance</department>
+        <position>Financial Analyst</position>
+        <salary>63000</salary>
+    </employee>
+
+    <employee>
+        <id>1007</id>
+        <firstName>David</firstName>
+        <lastName>Miller</lastName>
+        <department>Sales</department>
+        <position>Sales Representative</position>
+        <salary>55000</salary>
+    </employee>
+
+    <employee>
+        <id>1008</id>
+        <firstName>Lisa</firstName>
+        <lastName>Davis</lastName>
+        <department>Customer Service</department>
+        <position>Customer Support Specialist</position>
+        <salary>52000</salary>
+    </employee>
+
+    
+
+</employees>
