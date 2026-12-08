@@ -1,0 +1,57 @@
+body {
+    background-color: lightyellow;
+    color: black;
+    font-family: Arial;
+    margin: 10px;
+}
+
+header {
+    background-color: pink;
+    padding: 10px;
+}
+
+h1 {
+    color: darkred;
+}
+
+nav {
+    background-color: lightblue;
+    padding: 10px;
+    
+}
+
+nav a {
+    color: rgb(11, 11, 15);
+    margin-right: 10px;
+}
+
+main {
+    background-color: white;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+h2 {
+    color: purple;
+}
+
+p {
+    line-height: 1.5;
+}
+
+footer {
+    background-color: orange;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+/* Background image effect */
+body {
+    background-image: repeating-linear-gradient(
+        45deg,
+        lightyellow,
+        lightyellow 10px,
+        #fff5cc 10px,
+        #fff5cc 20px
+    );
+}
