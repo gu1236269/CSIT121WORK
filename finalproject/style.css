@@ -1,0 +1,79 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: lightyellow;
+}
+
+header {
+    background-color: yellow;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    background-color: darkblue;
+    padding: 12px;
+    text-align: center; }
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+}
+
+nav a:hover {
+    background-color: orange;
+    color: black; }
+
+main {
+    background-color: white;
+    margin: 20px;
+    padding: 20px; }
+
+
+h2 {
+    color: darkblue; }
+
+
+img {
+    max-width: 100%;
+    height: auto; }
+
+
+table {
+    border-collapse: collapse;
+    width: 100%; }
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: left; }
+
+th {
+    background-color: lightblue; }
+
+
+footer {
+    background-color: darkblue;
+    color: white;
+    text-align: center;
+    padding: 15px; }
+
+
+body {
+    background-image: url("https://images.unsplash.com/photo-1445116572660-236099ec97a0");
+    background-size: cover; }
+
+
+@media screen and (max-width: 800px) 
+{
+    nav a {
+        display: block;
+        padding: 10px; }
+
+    main {
+        margin: 10px; }
+
+    table {
+        font-size: 14px; } }
